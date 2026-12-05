@@ -160,9 +160,9 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="https://paramonos.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/images/ko/game-options.webp" alt="항상 대시, 명령 기억, BGM 크기가 백업에 들어간 게임 옵션 탭" width="100%">
+<img src="https://paramonos.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/images/ko/game-options.webp" alt="항상 대시, 명령 기억, BGM 크기가 고정된 게임 옵션 탭" width="100%">
 <br><b>게임 옵션</b>
-<br>항상 대시, 명령 기억, 소리 크기를 치트 창에서 바꿔요. 여기서 바꾼 것만 설정 백업에 들어가서, 새 게임에 백업을 복원하면 옵션을 다시 맞출 필요가 없어요.
+<br>항상 대시, 명령 기억, 소리 크기를 치트 창에서 바꿔요. 여기서 바꾼 것은 고정돼서 게임을 켤 때마다 그 값으로 맞춰지고, 설정 백업으로 새 게임에 옮기면 옵션을 다시 맞출 필요가 없어요.
 </td>
 <td width="50%" valign="top">
 <img src="https://paramonos.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/images/ko/backup.webp" alt="백업 폴더와 백업 · 복원 단추가 있는 설정 화면" width="100%">

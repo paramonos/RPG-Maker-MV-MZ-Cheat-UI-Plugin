@@ -160,9 +160,9 @@ There are two ways to add the cheat. Pick the one that suits you.
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="https://paramonos.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/images/en/game-options.webp" alt="The Game options tab with Always dash, Remember commands and BGM volume in the backup" width="100%">
+<img src="https://paramonos.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/images/en/game-options.webp" alt="The Game options tab with Always dash, Remember commands and BGM volume pinned" width="100%">
 <br><b>Game options</b>
-<br>Change Always dash, Remember commands and volume from the cheat window. Only what you change here goes into the settings backup, so restoring it in a new game means no setting up the options again.
+<br>Change Always dash, Remember commands and volume from the cheat window. What you change here is pinned, so the game is set back to it every time it starts, and moving it to a new game with the settings backup means no setting up the options again.
 </td>
 <td width="50%" valign="top">
 <img src="https://paramonos.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/images/en/backup.webp" alt="Settings with a backup folder and Back up and Restore buttons" width="100%">

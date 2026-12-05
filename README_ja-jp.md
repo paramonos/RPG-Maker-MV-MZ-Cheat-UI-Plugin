@@ -160,9 +160,9 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="https://paramonos.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/images/ja/game-options.webp" alt="常時ダッシュ、コマンド記憶、BGM の音量がバックアップに入ったゲーム設定タブ" width="100%">
+<img src="https://paramonos.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/images/ja/game-options.webp" alt="常時ダッシュ、コマンド記憶、BGM の音量が固定されたゲーム設定タブ" width="100%">
 <br><b>ゲーム設定</b>
-<br>常時ダッシュ、コマンド記憶、音量をチートウィンドウから変えられます。ここで変えたものだけが設定のバックアップに入るので、新しいゲームでバックアップを復元すればオプションを合わせ直す必要はありません。
+<br>常時ダッシュ、コマンド記憶、音量をチートウィンドウから変えられます。ここで変えたものは固定され、起動するたびにその値に合わせます。設定のバックアップで新しいゲームに移せば、オプションを合わせ直す必要はありません。
 </td>
 <td width="50%" valign="top">
 <img src="https://paramonos.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/images/ja/backup.webp" alt="バックアップフォルダーとバックアップ・復元ボタンがある設定画面" width="100%">

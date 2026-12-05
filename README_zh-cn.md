@@ -160,9 +160,9 @@
 </tr>
 <tr>
 <td width="50%" valign="top">
-<img src="https://paramonos.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/images/zh/game-options.webp" alt="始终奔跑、记住指令和 BGM 音量已进入备份的游戏选项页" width="100%">
+<img src="https://paramonos.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/images/zh/game-options.webp" alt="始终奔跑、记住指令和 BGM 音量已固定的游戏选项页" width="100%">
 <br><b>游戏选项</b>
-<br>在作弊窗口里修改始终奔跑、记住指令和音量。只有在这里改过的项目才会进入设置备份，在新游戏里恢复备份后，就不用重新调选项了。
+<br>在作弊窗口里修改始终奔跑、记住指令和音量。在这里改过的项目会被固定，每次启动游戏都会调回这个值；用设置备份搬到新游戏后，就不用重新调选项了。
 </td>
 <td width="50%" valign="top">
 <img src="https://paramonos.github.io/RPG-Maker-MV-MZ-Cheat-UI-Plugin/images/zh/backup.webp" alt="有备份文件夹和备份、恢复按钮的设置画面" width="100%">
