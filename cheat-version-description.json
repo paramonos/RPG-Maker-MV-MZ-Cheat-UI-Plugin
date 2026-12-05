@@ -1,10 +1,10 @@
 {
-  "version": "v2.2.0",
+  "version": "v2.3.0",
   "schema": 1,
   "minimumNwjsVersion": "0.25.4",
   "updatableFrom": "v2.0.0",
   "listings": {
-    "mv": "5500710009e8f43b01ef8926d5be8fbd4abe8f0a392823e20f48f9d27e22fae5",
-    "mz": "5500710009e8f43b01ef8926d5be8fbd4abe8f0a392823e20f48f9d27e22fae5"
+    "mv": "04eac64202deebd1a0be7dd5a1b82e11a30947ffbda8d0bb09125ec95cc160dd",
+    "mz": "04eac64202deebd1a0be7dd5a1b82e11a30947ffbda8d0bb09125ec95cc160dd"
   }
 }

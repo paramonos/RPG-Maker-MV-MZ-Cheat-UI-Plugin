@@ -1,0 +1,24 @@
+{
+  "files": [
+    {
+      "path": "cheat-version-description.json",
+      "sha256": "977c6bcd878fac033f639c0add24a3a378d42fb42ca4edd636b94465bcc5e2ed"
+    },
+    {
+      "path": "cheat/cheat.css",
+      "sha256": "0fb1104ab39c7b87917ed9ebb28344a42026f84f7b41ae3f54f1fce537a75f48"
+    },
+    {
+      "path": "cheat/cheat.js",
+      "sha256": "6492a8955727bd4202f68467395c8f76e165706726954461ac13d19c5508f912"
+    },
+    {
+      "path": "cheat/init/import.js",
+      "sha256": "8c9e0f62f300a154d70c4ca4161909fdba2a1536e0c6885c41f093dba2aad21e"
+    },
+    {
+      "path": "cheat/LICENSES.txt",
+      "sha256": "6d7e6d13766b9bc7cf4ff189184f8b04e14cb52ed674e1108ae11591c6664c66"
+    }
+  ]
+}

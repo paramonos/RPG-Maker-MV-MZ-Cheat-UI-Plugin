@@ -2,6 +2,14 @@
   "schema": 1,
   "versions": [
     {
+      "version": "v2.3.0",
+      "minimumNwjsVersion": "0.25.4",
+      "listings": {
+        "mv": "04eac64202deebd1a0be7dd5a1b82e11a30947ffbda8d0bb09125ec95cc160dd",
+        "mz": "04eac64202deebd1a0be7dd5a1b82e11a30947ffbda8d0bb09125ec95cc160dd"
+      }
+    },
+    {
       "version": "v2.2.0",
       "minimumNwjsVersion": "0.25.4",
       "listings": {
